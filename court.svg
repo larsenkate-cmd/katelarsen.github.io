@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Half-court diagram">
+  <rect width="400" height="240" rx="10" fill="#002E5D"/>
+  <g fill="none" stroke="#9ec3ff" stroke-width="3" opacity="0.9">
+    <rect x="14" y="14" width="372" height="212" rx="4"/>
+    <line x1="386" y1="14" x2="386" y2="226"/>
+    <circle cx="386" cy="120" r="34"/>
+    <rect x="300" y="78" width="86" height="84"/>
+    <circle cx="300" cy="120" r="42"/>
+    <path d="M386 40 A 80 80 0 0 0 386 200" />
+    <circle cx="326" cy="120" r="6" fill="#ef7e22" stroke="none"/>
+  </g>
+</svg>
